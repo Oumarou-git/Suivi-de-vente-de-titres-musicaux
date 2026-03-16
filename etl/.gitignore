@@ -1,0 +1,102 @@
+# ========================
+# Système d'exploitation
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# Éditeurs & IDEs
+# ========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ========================
+# Dépendances
+# ========================
+node_modules/
+vendor/
+.pnp
+.pnp.js
+
+# ========================
+# Build & Distribution
+# ========================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.class
+*.o
+*.a
+
+# ========================
+# Variables d'environnement
+# ========================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Tests & Couverture
+# ========================
+coverage/
+.nyc_output/
+.pytest_cache/
+htmlcov/
+
+# ========================
+# Packages & Archives
+# ========================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ========================
+# Bases de données locales
+# ========================
+*.sqlite
+*.sqlite3
+*.db
+
+# ========================
+# Données
+# ========================
+data/
+
+# ========================
+# Divers
+# ========================
+.tmp/
+tmp/
+temp/
